@@ -61,7 +61,6 @@
 | artist_id   | integer   |                       |
 | playlist_id | integer   |                       |
 | artist_id   | integer   |                       |
-| playlist_id | integer   |                       |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
