@@ -14,6 +14,14 @@
 * index on ```email, unique: true```
 * index on ```session_token, unique: true```
 
+## artists
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| artist_name | string    | not null              |
+
+* index on ```artist_name, unique: true```
+
 ## songs
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
