@@ -5,30 +5,41 @@
             1: {
                 id: 1,
                 username: 'djames93',
-                artist: true/false,
             }
             2: {
                 id: 2,
                 username: 'rosenator',
-                artist: true/false,
             }
             3: {
                 id: 3,
                 username: 'patrick214',
-                artist: true/false,
+            }
+        }
+        artists: {
+            1: {
+                id: 1,
+                artist_name: 'Van Morrison',
+            }
+            2: {
+                id: 2,
+                artist_name: 'Bill Evans',
+            }
+            3: {
+                id: 3,
+                artist_name: 'Stevie Wonder',
             }
         }
         songs: {
             1: {
                 id: 1,
                 songName: 'Moondance',
-                artist: 'Van Morrison',
+                artist_id: 1
                 albumId: 1,
             }
             2: {
                 id: 2,
                 songName: 'Peace Piece',
-                arist: 'Bill Evans',
+                artist_id: 2
                 albumId: 2,
             }
         }
@@ -36,12 +47,12 @@
             1: {
                 id: 1,
                 albumTitle: 'Moondance',
-                artistId: '12',
+                artistId: '1',
             }
             2: {
                 id: 2,
                 albumTitle: 'Everybody Digs Bill Evans',
-                artistId: '52',
+                artistId: '2',
             }
         }
         playlists: {
