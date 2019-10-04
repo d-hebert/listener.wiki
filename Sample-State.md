@@ -5,14 +5,17 @@
             1: {
                 id: 1,
                 username: 'djames93',
+                friend_ids: [...]
             }
             2: {
                 id: 2,
                 username: 'rosenator',
+                friend_ids: [...]
             }
             3: {
                 id: 3,
                 username: 'patrick214',
+                friend_ids: [...]
             }
         }
         artists: {
@@ -48,11 +51,13 @@
                 id: 1,
                 albumTitle: 'Moondance',
                 artistId: '1',
+                songIds: [2, ...]
             }
             2: {
                 id: 2,
                 albumTitle: 'Everybody Digs Bill Evans',
                 artistId: '2',
+                songIds: [2, ...]
             }
         }
         playlists: {
