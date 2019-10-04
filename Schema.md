@@ -25,7 +25,7 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| song_name   | string    | not null              |
+| song_title   | string    | not null              |
 | album_id    | integer   | not null              |
 | artist_id   | integer   | not null              |
 | created_at  | datetime  | not null              |
