@@ -22,6 +22,7 @@ main components:
     * playlist form
 * ```/playlist/edit```
     * playlist form
+* ```/album/:album_id```
 * ```/playlist/:playlist_id```
-* ```/artist/:artist:id```
-* ```/user/```
+* ```/artist/:artist_id```
+* ```/user/:user_id```
